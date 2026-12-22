@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hasnat Mohammad Nayeem</title>
-<meta name="claude:search" content="Personal academic website of Hasnat Mohammad Nayeem, a theoretical physics student at the University of Dhaka. Pages for research papers and projects, teaching, writing on theoretical physics and Olympiads, about me and experiences, with a CV. A black menu bar and a chalkboard banner with hand-drawn physics sit above a page whose background is a spacetime grid that bends towards the cursor, white by day and black by night, with a switch.">
+<meta name="claude:search" content="Personal academic website of Hasnat Mohammad Nayeem, a theoretical physicist with an M.Sc. from the University of Dhaka. Pages for research papers and projects, teaching, writing on theoretical physics and Olympiads, a blog, about me and experiences, with a CV. A black menu bar and a picture banner sit above a page whose background is a spacetime grid that bends towards the cursor, white by day and black by night, with a switch.">
 <meta name="description" content="Hasnat Mohammad Nayeem, theoretical physics, University of Dhaka. Quantum field theory, effective field theory and quantum effects in gravity.">
 <style>
 /* LaTeX fonts: Computer Modern Roman for text, Computer Modern Sans Bold for everything bold. Bangla: Kalpurush */
@@ -34,22 +34,21 @@ sub,sup{line-height:0;font-size:.72em}
 <body>
 <canvas id="space" aria-hidden="true"></canvas>
 <header class="top"><div><a class="me" href="#home">Nayeem's Portfolio</a>
-<nav aria-label="Main"><a href="#home">Home</a><a href="#research">Research</a><a href="#teaching">Teaching</a><a href="#writing">Writing</a><a href="#about-me">About Me</a><a href="#experiences">Experiences</a></nav><button id="mode" aria-label="Switch between day and night mode"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path class="moon" d="M20 14.5A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/><g class="sun"><circle cx="12" cy="12" r="4.200"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></g></svg></button></div></header>
+<nav aria-label="Main"><a href="#home">Home</a><a href="#research">Research</a><a href="#teaching">Teaching</a><a href="#writing">Writing</a><a href="#blog">Blog</a><a href="#about-me">About Me</a><a href="#experiences">Experiences</a></nav><button id="mode" aria-label="Switch between day and night mode"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path class="moon" d="M20 14.5A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/><g class="sun"><circle cx="12" cy="12" r="4.200"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></g></svg></button></div></header>
 
 <style>
-.board{position:relative;background:light-dark(#1f2422,transparent);border-bottom:1px solid light-dark(#1f2422,#2b2f3a);color:#fff;overflow:hidden;display:grid;place-items:center;height:330px;text-align:center}
-.board svg{position:absolute;inset:0;width:100%;height:100%;opacity:.5}.board>div{position:relative;padding:0 24px;max-width:1080px;text-shadow:0 0 18px var(--sh),0 0 8px var(--sh),0 0 30px var(--sh);--sh:light-dark(#1f2422,#000)}
-.board q{font:italic 400 clamp(26px,3.3vw,40px)/1.35 var(--text);display:block;text-wrap:balance}.board cite{display:block;margin-top:10px;font-size:18px}
-.board b{font-size:clamp(38px,6vw,64px);line-height:1.1}.board.in{height:230px}.board.in .c{display:none}.board text{font:italic 400 32px var(--text);fill:#fff}
-@media(max-width:700px){.board{height:270px}.board.in{height:170px}}
+.board{position:relative;background:#171717;overflow:hidden;height:min(56.4vw,560px);border-bottom:1px solid light-dark(#171717,#2b2f3a)}.board.in{height:clamp(120px,19vw,250px)}
+.board svg{position:absolute;inset:0;width:100%;height:100%;opacity:.3}.board.has svg{display:none}
+#pic{display:block;height:100%;width:auto;max-width:none;margin:auto;opacity:0}.board.has #pic{opacity:1}.board.in #pic{width:100%;object-fit:cover;object-position:50% 66%}
+@media(min-width:1000px){.board:not(.in) #pic{-webkit-mask:linear-gradient(90deg,#0000,#000 3%,#000 97%,#0000);mask:linear-gradient(90deg,#0000,#000 3%,#000 97%,#0000)}}
+#slogan{padding-top:18px}#slogan h1{font-size:clamp(34px,5vw,50px);line-height:1.1}#slogan q{font:italic 400 clamp(22px,2.7vw,31px)/1.3 var(--text);display:block;text-align:center;text-wrap:balance}#slogan cite{display:block;text-align:center;color:var(--soft)}#slogan:empty{display:none}
 </style>
 <div class="board" id="board">
-<svg viewBox="0 0 1400 330" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><filter id="ch" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence baseFrequency=".7" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter></defs>
-<g filter="url(#ch)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path id="g1"/><path id="g2"/><circle cx="322" cy="70" r="38"/><path d="M316 26l12 6-11 8M328 102l-12 6 11 8"/>
-<path d="M1065 172.7L1067 188.3L1070 202.1L1073 214.1L1076 224.5L1078 233.3L1081 240.8L1084 247.0L1086 251.9L1089 255.8L1092 258.6L1095 260.6L1097 261.7L1100 262.0L1103 261.7L1105 260.8L1108 259.4L1111 257.5L1114 255.3L1116 252.7L1119 249.9L1122 247.0L1124 243.9L1127 240.7L1130 237.5L1133 234.3L1135 231.2L1138 228.2L1141 225.3L1144 222.6L1146 220.1L1149 217.8L1152 215.8L1154 214.1L1157 212.6L1160 211.5L1163 210.7L1165 210.2L1168 210.0L1171 210.2L1173 210.7L1176 211.5L1179 212.6L1182 214.1L1184 215.8L1187 217.8L1190 220.1L1192 222.6L1195 225.3L1198 228.2L1201 231.2L1203 234.3L1206 237.5L1209 240.7L1212 243.9L1214 247.0L1217 249.9L1220 252.7L1222 255.3L1225 257.5L1228 259.4L1231 260.8L1233 261.7L1236 262.0L1239 261.7L1241 260.6L1244 258.6L1247 255.8L1250 251.9L1252 247.0L1255 240.8L1258 233.3L1260 224.5L1263 214.1L1266 202.1L1269 188.3L1271 172.7M1168 268V130m-6 10 6-12 6 12M1048 268h240m-11-6 12 6-12 6"/><circle cx="1168" cy="202" r="7" fill="#fff"/>
-</g>
-<g filter="url(#ch)"><text x="150" y="206">F<tspan font-size="22" dy="9">0</tspan><tspan dy="-9"> = F + z f(A)</tspan></text><text x="150" y="274">β<tspan font-size="22" dy="9">0</tspan><tspan dy="-9"> ⊃ − (4/3) T</tspan><tspan font-size="22" dy="9">F</tspan><tspan dy="-9"> n</tspan><tspan font-size="22" dy="9">f</tspan></text><text class="c" x="940" y="66">Tr e<tspan font-size="22" dy="-13">−tD</tspan><tspan dy="13"> ~ Σ t</tspan><tspan font-size="22" dy="-13">(n−d)/2</tspan><tspan dy="13"> a</tspan><tspan font-size="22" dy="9">n</tspan></text><text class="c" x="450" y="300">∂<tspan font-size="22" dy="9">μ</tspan><tspan dy="-9"> J</tspan><tspan font-size="22" dy="-13">μ5</tspan><tspan dy="13"> ≠ 0</tspan></text><text class="c" x="700" y="300">S = A / 4G + c log A</text><text class="c" x="560" y="44">D<tspan font-size="22" dy="9">μ</tspan><tspan dy="-9"> = ∂</tspan><tspan font-size="22" dy="9">μ</tspan><tspan dy="-9"> − i g A</tspan><tspan font-size="22" dy="9">μ</tspan></text></g></svg>
-<div id="slogan"></div></div>
+<!-- To change this background, upload a picture named banner.jpg (or banner.png) next to index.html -->
+<svg viewBox="0 0 1400 330" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path id="well" fill="none" stroke="#9fb6d8" stroke-width="1"/></svg>
+<img id="pic" src="banner.jpg" alt="" onload="this.parentNode.classList.add('has')" onerror="this.onerror=null;this.src='banner.png'">
+</div>
+<div id="slogan" class="w"></div>
 
 <main>
 <!-- ================= HOME ================= -->
@@ -64,10 +63,10 @@ sub,sup{line-height:0;font-size:.72em}
 </style>
 <section class="w hi"><img src="portrait.jpg" alt="Hasnat Mohammad Nayeem in front of a flowering bougainvillea"><div>
 <h1><span>Hi I'm</span> Hasnat Mohammad Nayeem</h1>
-<p>I am an M.Sc. student of Theoretical Physics at the University of Dhaka. I completed my B.Sc. in EEE at the Islamic University of Technology. <strong>I work on quantum field theory, effective field theory, and quantum effects in gravity.</strong> My two papers so far are on first-order formulations of QCD and of hidden local symmetry.</p>
+<p>I completed my M.Sc. in Theoretical Physics at the University of Dhaka in October 2026, after a B.Sc. in EEE at the Islamic University of Technology. <strong>I work on quantum field theory, effective field theory, and quantum effects in gravity.</strong> My two papers so far are on first-order formulations of QCD and of hidden local symmetry.</p>
 <p>I have a deep passion for rigorous mathematics and problem solving, sparked by years in the Olympiad circuit. I am Academic Coordinator and Mentor of the Bangladesh Physics Olympiad (BDPhO) and Academic Mentor of the Bangladesh Olympiad on Astronomy and Astrophysics (BDOAA).</p>
 <p>I am looking for a Master's or Ph.D. program in Theoretical Physics. If you have an opportunity, please <a href="#contact">contact me</a>.</p>
-<div class="go"><a class="btn" href="#cv">My Resume</a><a class="btn" href="#about-me">About Me</a></div></div></section>
+<div class="go"><a class="btn" href="CV_Hasnat.pdf">My Resume</a><a class="btn" href="#about-me">About Me</a></div></div></section>
 <section class="band"><div class="w"><div class="hd"><h2>Research Interest</h2><a href="#research">See my research</a></div><div class="ri">
 <div><h3><a href="#research">QFT and Effective Field Theory</a></h3><ul><li>Yang-Mills theory, first-order formulations of gauge theories</li><li>Background-field and heat-kernel methods</li><li>Nonlinear sigma models</li><li>Renormalization and &beta;-functions</li></ul></div>
 <div><h3><a href="#black-hole-entropy">Gravity and Quantum Effects</a></h3><ul><li>Einstein-Hilbert, Palatini and Einstein-Cartan formalisms of GR</li><li>Heat kernels and one-loop effective actions on curved backgrounds</li><li>Black-hole entropy corrections</li></ul></div></div></div></section>
@@ -84,47 +83,62 @@ sub,sup{line-height:0;font-size:.72em}
 .sm .it{padding-bottom:7px;margin-bottom:7px}
 .nums{display:flex;flex-wrap:wrap;gap:12px 44px;list-style:none!important;padding:0!important;margin:6px 0!important}.nums b{display:block;font-size:36px;line-height:1.2;color:var(--head)}
 .pics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0}.pics img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:4px}
+.certs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:18px 0 8px}.certs figure{margin:0}.certs img{width:100%;aspect-ratio:1024/724;object-fit:contain;background:#fff}.certs a,.shot{display:block;border:1px solid var(--line);border-radius:4px;overflow:hidden}.certs a:hover,.shot:hover{border-color:var(--warp)}.certs figcaption{font-size:16px;color:var(--soft);margin-top:5px;line-height:1.3}.shot{width:min(420px,100%);margin-top:10px}.shot img{width:100%}@media(max-width:700px){.certs{grid-template-columns:1fr}}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:0 34px;margin-bottom:12px}.two div{padding:6px 0;border-bottom:1px solid var(--line);line-height:1.45}.two small{display:block;font-size:16px;color:var(--soft)}.vh{font-size:20.5px;margin:14px 0 2px}
 main{padding-bottom:26px}#v-home{margin-bottom:-26px}
 @media(max-width:700px){.it{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}.pics{grid-template-columns:1fr}.s>h2{font-size:27px}}
 </style>
 <div class="view" id="v-research" hidden><div class="w">
-<nav class="jump" aria-label="On this page"><a href="#publications">Publications</a><a href="#projects">Research projects</a><a href="#activities">Research activities</a></nav>
+<nav class="jump" aria-label="On this page"><a href="#publications">Publications</a><a href="#projects">Research projects</a><a href="#internship">Research internship</a><a href="#activities">Research activities</a><a href="#schools">Schools and workshops</a><a href="#tensor-psi">Tensor PSI</a></nav>
 <section class="s" id="publications"><h2>Publications</h2>
-<div class="it"><span>December 2026</span><div><h3>First-Order Hidden Local Symmetry Beyond the Classical Level</h3><p class="by"><strong>H. M. Nayeem</strong>, A. Momen, M. T. A. Khan</p><p><a href="https://arxiv.org/abs/2612.02292">arXiv:2612.02292</a> [hep-th]</p></div></div>
-<div class="it"><span>November 2026</span><div><h3>Quark-Loop Corrections and Auxiliary Field-Strength Mixing in First-Order QCD</h3><p class="by"><strong>H. M. Nayeem</strong></p><p><a href="https://arxiv.org/abs/2611.34421">arXiv:2611.34421</a> [hep-th]</p></div></div></section>
+<div class="it"><span>December 2026</span><div><h3>First-Order Hidden Local Symmetry Beyond the Classical Level</h3><p class="by"><strong>H. M. Nayeem</strong>, A. Momen, M. T. A. Khan</p><p><a href="https://arxiv.org/pdf/2612.02292">PDF</a>, <a href="https://arxiv.org/abs/2612.02292">arXiv:2612.02292</a> [hep-th]</p></div></div>
+<div class="it"><span>November 2026</span><div><h3>Quark-Loop Corrections and Auxiliary Field-Strength Mixing in First-Order QCD</h3><p class="by"><strong>H. M. Nayeem</strong></p><p><a href="https://arxiv.org/pdf/2611.34421">PDF</a>, <a href="https://arxiv.org/abs/2611.34421">arXiv:2611.34421</a> [hep-th]</p></div></div></section>
 <section class="s" id="projects"><h2>Research Projects</h2>
-<div class="it"><span>Nov 2026 to present</span><div><h3>Generalized Symmetries and Neutrino Masses</h3><p class="by">With <a href="https://scholar.google.com/citations?user=t4N2ncwAAAAJ">Ahmed Rakin Kamal</a>, PhD student, Masaryk University, Czech Republic</p><p>Studying non-invertible chiral symmetries in <i>Z</i>&prime; extensions of the Standard Model and their nonperturbative breaking by monopoles, following C&oacute;rdova, Hong, Koren and Ohmori (<a href="https://arxiv.org/abs/2211.07639">arXiv:2211.07639</a>), and how they protect small neutrino masses.</p></div></div>
-<div class="it" id="black-hole-entropy"><span>Aug to Nov 2026</span><div><h3>Quantum Corrections to the Black Hole Entropy</h3><p class="by">ICTP PWF research internship. Mentor: <a href="https://scholar.google.com/citations?user=6LkYd3cAAAAJ">Dr Gurmeet Singh Punia</a>, PCFT, USTC</p><ul>
+<div class="it" id="black-hole-entropy"><span>Aug 2026 to present</span><div><h3>Quantum Corrections to the Black Hole Entropy</h3><p class="by">With <a href="https://scholar.google.com/citations?user=6LkYd3cAAAAJ">Dr Gurmeet Singh Punia</a>, PCFT, USTC. Ongoing; it began as an <a href="#internship">ICTP PWF research internship</a></p><ul>
 <li>Built the one-loop toolkit for curved spaces: functional determinants by spectral, zeta-function and proper-time methods, comparing which divergences each scheme removes; Seeley-DeWitt coefficients (<i>a</i><sub>0</sub>, <i>a</i><sub>2</sub>, symbolic <i>a</i><sub>4</sub>); exact heat kernels on <i>S</i><sup>2</sup>, <i>H</i><sup>2</sup>, <i>H</i><sup>3</sup>; and the graviton partition function on thermal AdS<sub>3</sub>.</li>
-<li>Worked through all calculations of David et al. (<a href="https://arxiv.org/abs/2112.09444">arXiv:2112.09444</a>): <i>a</i><sub>4</sub> coefficients of minimal <i>N</i> = 2 gauged supergravity and the logarithmic correction to AdS<sub>4</sub> black-hole entropy, including AdS<sub>2</sub> &times; <i>S</i><sup>2</sup> and zero modes, and why, unlike in flat space, this correction is not purely topological.</li></ul><p><a href="https://drive.google.com/file/d/1o4ecydT9ypEpFkbCpwHaQJKfe-zrTz-0/view?usp=sharing">Notes (PDF)</a></p></div></div>
+<li>Worked through all calculations of David et al. (<a href="https://arxiv.org/abs/2112.09444">arXiv:2112.09444</a>): <i>a</i><sub>4</sub> coefficients of minimal <i>N</i> = 2 gauged supergravity and the logarithmic correction to AdS<sub>4</sub> black-hole entropy, including AdS<sub>2</sub> &times; <i>S</i><sup>2</sup> and zero modes, and why, unlike in flat space, this correction is not purely topological.</li></ul></div></div>
 <div class="it"><span>2026</span><div><h3>Quark-Loop Corrections and Auxiliary Field-Strength Mixing in First-Order QCD</h3><p class="by">Mentored by <a href="https://scholar.google.com/citations?user=UahrXmEAAAAJ">Dr Arshad Momen</a>, IUB</p><ul>
 <li>Computed the one-loop massless-quark contribution to the QCD &beta;-function in the first-order background-field formalism, recovering &beta;<sub>0</sub> &sup; &minus;(4/3) <i>T</i><sub>F</sub> <i>n</i><sub>f</sub> in a general covariant gauge.</li>
 <li>Showed that quark divergences are absorbed entirely by the auxiliary-field mixing <i>F</i><sub>0</sub> = <i>F</i> + <i>z</i> <i>f</i>(<i>A</i>), which reproduces &alpha;<sub>s</sub> decoupling at a heavy-quark threshold and separates gluon exchange from a four-quark contact term below it.</li></ul><p>Paper: <a href="https://arxiv.org/abs/2611.34421">arXiv:2611.34421</a></p></div></div>
 <div class="it"><span>2025 to 2026</span><div><h3>M.Sc. Thesis: Geometric Renormalization of the <i>G/H</i> Chiral Model in First-Order Hidden Local Symmetry</h3><p class="by">Supervisors: <a href="https://scholar.google.com/citations?user=MaFxsaAAAAAJ">Dr Md Tanjib Atique Khan</a>, <a href="https://scholar.google.com/citations?user=UahrXmEAAAAJ">Dr Arshad Momen</a>. University of Dhaka</p><ul>
 <li>Established the classical equivalence of the first- and second-order HLS formulations, using background-field gauge fixing and exact integration of the auxiliary tensor field, and extended this after the thesis to quantum equivalence at all orders (<a href="https://arxiv.org/abs/2612.02292">arXiv:2612.02292</a>).</li>
-<li>Showed with heat-kernel methods that in <i>D</i> = 2 &minus; &epsilon; the one-loop divergence of the Goldstone sector is the target-space Ricci tensor (Friedan), while near <i>D</i> = 4 it first appears at four-derivative order. Also showed that classical agreement of the reduced actions does not by itself guarantee equal quantum effective actions.</li></ul><p><a href="https://drive.google.com/file/d/1P-D4nG_CRyii-HRBOfbv6kc9Snh1e022/view?usp=sharing">Thesis slides</a></p></div></div>
+<li>Showed with heat-kernel methods that in <i>D</i> = 2 &minus; &epsilon; the one-loop divergence of the Goldstone sector is the target-space Ricci tensor (Friedan), while near <i>D</i> = 4 it first appears at four-derivative order. Also showed that classical agreement of the reduced actions does not by itself guarantee equal quantum effective actions.</li></ul></div></div>
 <div class="it"><span>Jan to Jul 2024</span><div><h3>Quantum Chaos in the XXZ Spin Chain</h3><p class="by">Advisor: <a href="https://scholar.google.com/citations?user=UahrXmEAAAAJ">Dr Arshad Momen</a>, Independent University, Bangladesh</p><p>Studied two-point correlation functions of the XXZ and Ising chains as probes of quantum chaos (cf. <a href="https://arxiv.org/abs/1902.11086">arXiv:1902.11086</a>), derived the interaction Hamiltonian, and wrote the Python code.</p></div></div>
 <div class="it"><span>2023 to 2024</span><div><h3>B.Sc. Thesis: Plasmonic Coupling and Thermal Effects on Photothermal Response of Randomly Distributed Nanoparticles</h3><p class="by">Supervisor: <a href="https://scholar.google.com/citations?user=6gyN_V0AAAAJ">Dr Rakibul Hasan Sagor</a>. <a href="https://sites.google.com/iut-dhaka.edu/iutprg/">IUT Photonics Research Group</a></p><p>Modelled plasmonic coupling and thermal superposition in photothermal heating of nanoparticle ensembles.</p><p><a href="https://repository.iutoic-dhaka.edu/items/58e095d7-d8ed-4f04-8b01-c155e3c28f64">Thesis in the IUT repository</a></p></div></div></section>
+<section class="s sm" id="internship"><h2>Research Internship</h2>
+<div class="it"><span>Aug to Nov 2026</span><div><h3>ICTP Physics Without Frontiers</h3><p>Research internship on quantum corrections to black-hole entropy, mentored by <a href="https://scholar.google.com/citations?user=6LkYd3cAAAAJ">Dr Gurmeet Singh Punia</a>, PCFT, USTC. The internship has ended and the research with him continues. <a href="#black-hole-entropy">Read about the project</a></p></div></div></section>
 <section class="s sm" id="activities"><h2>Research Activities</h2>
-<div class="it"><span>Apr 2026</span><div><h3>Talk</h3><p><a href="https://drive.google.com/file/d/1IFWPMEB3Yd4Mw2GD4_wtle5x9mCHP2NL/view?usp=sharing">Renormalization of Massless Quarks in the First-Order Background Field Formalism of QCD</a>, <a href="https://drive.google.com/file/d/1nIpxi3MY1iiXTlQvPJOTW92cI0eRJlP0/view?usp=sharing">International Conference on Physics 2026</a>, University of Dhaka.</p></div></div>
-<div class="it"><span>Nov 2024</span><div><h3>Poster</h3><p><a href="https://drive.google.com/file/d/1QO2OIc3CfCDuHnu1MwDM5T2BtpwhwkpE/view?usp=sharing">Plasmonic Coupling and Thermal Effects on Photothermal Response of Randomly Distributed Nanoparticles</a>, <a href="https://drive.google.com/file/d/1TRwv-4GWSkMil0UEaakSm-n3ewceLb8H/view?usp=sharing">Centennial of Bose-Einstein Statistics</a>, University of Dhaka.</p></div></div>
+<div class="it"><span>Apr 2026</span><div><h3>Talk</h3><p>Renormalization of Massless Quarks in the First-Order Background Field Formalism of QCD, International Conference on Physics 2026, University of Dhaka.</p></div></div>
+<div class="it"><span>Nov 2024</span><div><h3>Poster</h3><p>Plasmonic Coupling and Thermal Effects on Photothermal Response of Randomly Distributed Nanoparticles, Centennial of Bose-Einstein Statistics, University of Dhaka. With Fahim Abrar and Md. Ahasanul Adib.</p><a class="shot" href="poster.jpg"><img src="poster.jpg" alt="Poster: Plasmonic Coupling and Thermal Effects on Photothermal Response of Randomly Distributed Nanoparticles" loading="lazy"></a></div></div>
 <div class="it"><span>2026</span><div><h3>Current reading</h3><p>The Skyrme model and baryons as topological solitons, suggested by Dr Momen. Paper: <a href="https://www.semanticscholar.org/paper/The-Skyrme-Model-Zahed-Brown/378b3106b4e2b89443a0295ec3e6427b1330ab28">The Skyrme Model</a>, I. Zahed and G. E. Brown.</p></div></div>
-<div class="it"><span>2022 to 2026</span><div><h3>Schools and workshops</h3><p>ICTP PWF schools, quantum information, and the Tensor PSI winter school. <a href="#schools">See them under Experiences</a>.</p></div></div></section>
+</section>
+<section class="s sm" id="schools"><h2>Schools and Workshops</h2>
+<div class="it"><span>2026</span><div>ICTP PWF School on Mathematics for Physics: Operators on Hilbert Spaces (online)</div></div>
+<div class="it"><span>2025</span><div>ICTP PWF School on Quantum Field Theory and the Standard Model (online)</div></div>
+<div class="it"><span>2025</span><div>ICTP PWF School on General Relativity and Cosmology (online)</div></div>
+<div class="it"><span>2024</span><div>Workshop on Quantum Information and Physics, IAS Princeton (online)</div></div>
+<div class="it"><span>2024</span><div>Glimpses into the Quantum World: Information, Technology and Applications, IUB, Dhaka</div></div>
+<div class="it"><span>2022</span><div><a href="#tensor-psi">1st Tensor PSI Winter School for Theoretical Physics</a>, Dhaka</div></div></section>
+<section class="s" id="tensor-psi"><h2>Tensor PSI Winter School 2022</h2>
+<p>I have had a passion for learning physics and mathematics since high school. In January 2022 I applied to the Tensor PSI Undergraduate Winter School for Theoretical Physics and got selected. About 100 students from Bangladesh and neighbouring countries applied, and selection was based on basic knowledge of quantum mechanics and quantum information. The school was organised in collaboration with the Perimeter Institute for Theoretical Physics, Canada.</p>
+<p>Our organiser and supervisor was <a href="https://www.bracu.ac.bd/about/people/tibra-ali-phd">Dr Tibra Ali</a>. For two weeks around 30 of us, with four mentors, worked through topics that are not usually covered in an undergraduate physics curriculum:</p>
+<ul><li>Symmetries, by Dr Giuseppe Sellaroli</li><li>Quantum information, by Dr Alioscia Hamma</li><li>Path integrals, by Dr Dan Wohns</li><li>Numerical methods, by Dr Aaron Szasz</li></ul>
+<div class="pics"><img src="tensor-class.jpg" alt="Winter school participants in front of a whiteboard"><img src="tensor-work.jpg" alt="Students working on tutorials in small groups"><img src="tensor-evening.jpg" alt="Winter school group at an evening gathering"></div>
+<p>It was a beautiful journey, and it gave me real motivation to keep learning. <a href="https://tensorcollege.org/tensor-psi-undergraduate-winter-school-for-theoretical-physics/">More about Tensor PSI</a></p></section>
 </div></div>
 
 <div class="view" id="v-teaching" hidden><div class="w">
 <section class="s"><h2>Teaching and Mentoring</h2>
 <div class="it"><span>2020 to present</span><div><h3>Academic Coordinator and Mentor, Bangladesh Physics Olympiad</h3><p>I set problems for the regional and national rounds, mark scripts, and teach at Olympiad camps. I train the students selected for the IPhO camp, and have taught the Bangladesh IPhO team several times. I have also run voluntary Olympiad workshops in 20 districts, including rural areas.</p><p>In this period Bangladesh won at the IPhO:</p><ul class="nums"><li><b>2</b>silver</li><li><b>7</b>bronze</li><li><b>11</b>honourable mentions</li></ul></div></div>
 <div class="it"><span>2020 to present</span><div><h3>Academic Mentor, Bangladesh Olympiad on Astronomy and Astrophysics</h3><p>Problem setting and teaching for the IOAA camps, on celestial mechanics and on orbital and planetary motion. I supervised the Bangladesh team at IOAA 2021, which won 1 bronze medal and 4 honourable mentions.</p></div></div>
-<div class="it"><span>2026</span><div><h3>Project Coach, <a href="https://drive.google.com/file/d/1qJtumB1AWF8vFeVyScm4p6UqEnUsKjAi/view?usp=sharing">CERN Beamline for Schools</a></h3><p>Team Konatori-135, in the top 50 of 712 proposals from 89 countries (<a href="https://beamlineforschools.cern/wp-content/uploads/2026/05/BL4S_all-winners_2026.pdf">shortlisted award</a>). Project: Reconstructing the &pi;<sup>0</sup> Invariant Mass and Measuring the <i>A</i>-Dependence of Charge-Exchange Cross Sections in Nuclear Targets.</p></div></div></section>
+<div class="it"><span>2026</span><div><h3>Project Coach, CERN Beamline for Schools</h3><p>Team Konatori-135, in the top 50 of 712 proposals from 89 countries (<a href="https://beamlineforschools.cern/wp-content/uploads/2026/05/BL4S_all-winners_2026.pdf">shortlisted award</a>). Project: Reconstructing the &pi;<sup>0</sup> Invariant Mass and Measuring the <i>A</i>-Dependence of Charge-Exchange Cross Sections in Nuclear Targets.</p></div></div></section>
 <section class="s"><h2>For Students</h2><p>I write lecture notes for students preparing for the Physics Olympiad, with solved questions, problem-solving techniques, examples, and references to historical and modern literature. They are on the <a href="#olympiad">Writing</a> page, along with my essays in Bangla on how to learn physics.</p></section>
 </div></div>
 
 <div class="view" id="v-writing" hidden><div class="w">
 <nav class="jump" aria-label="On this page"><a href="#theoretical-physics">Theoretical Physics</a><a href="#olympiad">Olympiad</a></nav>
 <section class="s" id="theoretical-physics"><h2>Theoretical Physics</h2>
-<div class="it"><span>Lecture notes</span><div><h3><a href="https://drive.google.com/file/d/1TrYQE680TItr--VAabvKSlCEM-SR8gB_/view?usp=sharing">Quantum Field Theory</a></h3><p>M.Sc. class notes, 2025, from lectures by <a href="https://www.du.ac.bd/faculty/faculty_details/TPHY/298">Dr Arshad Momen</a>.</p></div></div>
+<div class="it"><span>Lecture notes</span><div><h3><a href="https://drive.google.com/file/d/1TrYQE680TItr--VAabvKSlCEM-SR8gB_/view?usp=sharing">Quantum Field Theory</a></h3><p>Based on the M.Sc. lectures of <a href="https://www.du.ac.bd/faculty/faculty_details/TPHY/298">Dr Arshad Momen</a>. Prepared by Falguni Biswas and Muhammad Arif Hussain.</p></div></div>
 <div class="it"><span>Lecture notes</span><div><h3><a href="https://drive.google.com/drive/folders/1YdpblPVlNGRBhJ17thmQ1Qd3KOGvlKfz?usp=sharing">Quantum Mechanics</a></h3><p>M.Sc. lectures by <a href="https://www.du.ac.bd/faculty/faculty_details/NED/1850">Dr Khorshed Ahmed Kabir</a>.</p></div></div>
 <div class="it"><span>Essay in Bangla</span><div><h3><a href="#self-study" lang="bn">অন্য ডিপার্টমেন্টে পড়ে কিভাবে নিজে নিজে ফিজিক্স পড়াশোনা করা যায়</a></h3><p>A rough suggestion for university students in other departments, after about fifty messages asking me the same question.</p></div></div>
 <div id="vt"></div></section>
@@ -136,7 +150,7 @@ main{padding-bottom:26px}#v-home{margin-bottom:-26px}
 
 <style>
 .read{width:min(800px,100% - 24px);margin:24px auto;padding:26px clamp(14px,4vw,34px);background:var(--card);border-radius:4px;font:18.5px/1.62 var(--text)}.read h1{font-size:clamp(25px,4vw,34px);line-height:1.5;margin:14px 0 6px}.read h2{font-size:22px;line-height:1.55;margin:1.1em 0 .25em;color:var(--head)}
-.read .by{color:var(--soft);border-bottom:5px solid var(--line);padding-bottom:16px;margin-bottom:24px}.read ul{list-style:none;padding:0 0 0 22px;margin:0 0 .7em}.read li{padding:1px 0}
+.read .by{color:var(--soft);border-bottom:5px solid var(--line);padding-bottom:16px;margin-bottom:24px}.read img{margin:14px auto}.read pre{overflow-x:auto;background:var(--tint);padding:12px}.read ul{list-style:none;padding:0 0 0 22px;margin:0 0 .7em}.read li{padding:1px 0}
 .cv{padding-block:26px;width:min(960px,100% - 24px);margin:auto}.cv img{width:100%;border:1px solid var(--line);margin-bottom:16px}
 </style>
 <div class="view" id="v-starting-physics" hidden><article class="read" lang="bn"><a href="#olympiad" lang="en">Back to Writing</a><h1>পর্ব ০১: পদার্থবিজ্ঞান পড়াশোনা কিভাবে শুরু করা উচিৎ এবং জিরো লেভেলের রিসোর্স কি ও কিভাবে পড়তে হবে</h1><p class="by" lang="en">Hasnat Mohammad Nayeem</p>
@@ -229,43 +243,36 @@ main{padding-bottom:26px}#v-home{margin-bottom:-26px}
 <p>আবেগী ও উৎসুক পোলাপান: যারা চা কফি খেতে খেতে ফিজিক্স পড়তে চাও তোমরা পপুলার সায়েন্সের ফিজিক্স পড়লেই ভালো হবে সাথে সায়েন্স ফিকশনের মজার মজার স্টোরি ব্ল্যাকহোল থেকে Wormhole হয় ইত্যাদি। এসব ব্যাকগ্রাউন্ড থেকে যারা ফিজিক্স পড়ার আগ্রহ জন্মাবে তোমাদের জন্যে ফিজিক্স পড়াশোনা কন্টিনিউ করাটা জাহান্নাম ও হতে পারে আগে শিউর হয়ে নিও ফিজিক্স একচুয়ালি ধারণ করতে পারবে কিনা। আমি এই সাইডকে ছোট করছিনা, পপ সায়েন্স ও সায়েন্স ফিকশন পড়ে অনেকেই ফিজিক্সে আসে কিন্তু এটাও আগে থেকে জানতে হবে পপ সায়েন্সের ল্যাংগুয়েজ ও ফিজিক্স ফরমালি পড়ার ল্যাংগুয়েজ সেইম না এটা এক্সসেপ্ট করে সামনে আগাতে পারলে লাইফ ইজিয়ার হবে।</p>
 <p>সবশেষে এটা কোন ফরমাল আলাপ আলোচনা না৷ যারা শুধু জানতে চায় ফিজিক্স কিভাবে পড়াশোনা করব তাদের জন্যে এই ছোট্ট আলোচনা। আমি কাউকে Demotivate করতে চাই না কিন্তু আগে তুমি পুরোপুরি শিউর হও ফিজিক্স এর প্রতি আগ্রহ আছে কিনা নাকি পুরোটাই ইমোশনাল আলাপ। পরে মারা খেলে কুলকিনারা পাবানা৷ এই আলোচনা শুধুমাত্র যারা অন্য সাবজেক্ট বা ডিপার্টমেন্টে পড়ে ফিজিক্স পড়তে চায় তাদের জন্যে।</p>
 </article></div>
-<div class="view" id="v-cv" hidden><div class="cv"><p><a class="btn" href="CV_Hasnat.pdf">Download as PDF</a></p><img src="cv-1.png" alt="CV of Hasnat Mohammad Nayeem, page 1: research interests, education, publications and research experience"><img src="cv-2.png" alt="CV page 2: talks, schools, honors, teaching and skills"></div></div>
+<div class="view" id="v-blog" hidden><div class="w"><section class="s" style="padding-top:12px"><div id="posts"></div>
+<div class="it"><span>Bangla</span><div><h3><a href="#starting-physics" lang="bn">পর্ব ০১: পদার্থবিজ্ঞান পড়াশোনা কিভাবে শুরু করা উচিৎ এবং জিরো লেভেলের রিসোর্স কি ও কিভাবে পড়তে হবে</a></h3><p>For students in classes 8 to 12 who want to start learning physics.</p></div></div>
+<div class="it"><span>Bangla</span><div><h3><a href="#self-study" lang="bn">অন্য ডিপার্টমেন্টে পড়ে কিভাবে নিজে নিজে ফিজিক্স পড়াশোনা করা যায়</a></h3><p>For university students in other departments who want to learn physics on their own.</p></div></div></section></div></div>
+<div class="view" id="v-post" hidden><article class="read"><a href="#blog">All posts</a><h1 id="pt"></h1><p class="by" id="pd"></p><div id="pb"></div></article></div>
 
 <div class="view" id="v-about-me" hidden><div class="w">
-<section class="s"><h2>My Background</h2><p>Hello, I'm Hasnat Mohammad Nayeem. I completed my B.Sc. in Electrical and Electronic Engineering at the Islamic University of Technology and moved to theoretical physics for my M.Sc. at the University of Dhaka.</p>
+<section class="s"><h2>My Background</h2><p>Hello, I'm Hasnat Mohammad Nayeem. I completed my B.Sc. in Electrical and Electronic Engineering at the Islamic University of Technology and moved to theoretical physics for my M.Sc. at the University of Dhaka, which I completed in October 2026.</p>
 <p>My passion for science was sparked by Bangladesh's vibrant Olympiad culture, which piqued my interest in mathematics, physics and astronomy and turned problem solving into a lifelong pursuit. During my engineering degree I taught myself physics from MIT OpenCourseWare, covering mechanics, electromagnetism, thermal physics and waves, and studied real analysis, complex analysis and modern algebra online.</p>
-<p>Outside my academic life, I enjoy mentoring, drawing, watching movies, and spending time with friends and family. I strive to be a lifelong learner. As the saying goes, "Life is a complex with real and imaginary parts", and I am truly enjoying the journey.</p><p><a class="btn" href="#cv">My Resume</a></p></section>
+<p>Outside my academic life, I enjoy mentoring, drawing, watching movies, and spending time with friends and family. I strive to be a lifelong learner. As the saying goes, "Life is a complex with real and imaginary parts", and I am truly enjoying the journey.</p><p><a class="btn" href="CV_Hasnat.pdf">My Resume</a></p></section>
 <section class="s sm" id="education"><h2>Education</h2>
-<div class="it"><span>2025 to 2026</span><div><h3>M.Sc. in Theoretical Physics</h3><p><a href="https://www.du.ac.bd/body/TPHY">University of Dhaka</a>. Courses: Quantum Field Theory, Standard Model, Particle Physics, Advanced Statistical Mechanics, Condensed Matter Physics.</p></div></div>
+<div class="it"><span>Feb 2025 to Oct 2026</span><div><h3>M.Sc. in Theoretical Physics</h3><p><a href="https://www.du.ac.bd/body/TPHY">University of Dhaka</a>. Courses: Quantum Field Theory, Standard Model, Particle Physics, Advanced Statistical Mechanics, Condensed Matter Physics.</p></div></div>
 <div class="it"><span>2020 to 2024</span><div><h3>B.Sc. in Electrical and Electronic Engineering</h3><p><a href="https://www.iutoic-dhaka.edu/">Islamic University of Technology, OIC</a>. Relevant courses: Linear Algebra, Multivariable Calculus, Differential Equations, Statistics and Probability, Electromagnetic Fields and Waves, Numerical Methods.</p></div></div>
 <div class="it"><span>2017 to 2019</span><div><h3>Higher Secondary, Science</h3><p>Cumilla Victoria Government College.</p></div></div>
 <div class="it"><span>2012 to 2017</span><div><h3>Secondary, Science</h3><p>Cumilla Zilla School.</p></div></div></section>
-<section class="s sm" id="honors"><h2>Honors and Awards</h2><div id="ach"></div></section>
+<section class="s sm" id="honors"><h2>Honors and Awards</h2><div id="ach"></div><div class="certs">
+<figure><a href="imc-2021.jpg"><img src="imc-2021.jpg" alt="Third Prize certificate, International Mathematics Competition 2021" loading="lazy"></a><figcaption>IMC 2021, Third Prize</figcaption></figure>
+<figure><a href="physics-brawl-2024.jpg"><img src="physics-brawl-2024.jpg" alt="Physics Brawl Online 2024 diploma, 36th place" loading="lazy"></a><figcaption>Physics Brawl Online 2024, 36th place</figcaption></figure>
+<figure><a href="idm-2021.jpg"><img src="idm-2021.jpg" alt="Certificate of Excellence, International Day of Mathematics 2021, 8th position" loading="lazy"></a><figcaption>International Day of Mathematics 2021, 8th position</figcaption></figure></div></section>
 <section class="s sm"><h2>Skills</h2><div class="it"><span>Computing</span><div>Python (NumPy, SymPy, Manim), MATLAB, C/C++, LaTeX, Git and GitHub, Linux</div></div><div class="it"><span>Languages</span><div>Bangla (native), English (fluent)</div></div></section>
 </div></div>
 
 <div class="view" id="v-experiences" hidden><div class="w">
 <section class="s sm"><h2>Experience</h2>
-<div class="it"><span>Aug to Nov 2026</span><div><h3>Research intern, ICTP Physics Without Frontiers</h3><p>Quantum corrections to black-hole entropy. <a href="#black-hole-entropy">Read about the project</a></p></div></div>
 <div class="it"><span>2026</span><div><h3>Project Coach, CERN Beamline for Schools</h3><p>Team Konatori-135, top 50 of 712 proposals.</p></div></div>
 <div class="it"><span>2020 to present</span><div><h3>Coordinator and mentor, BDPhO and BDOAA</h3><p>Training Bangladesh's Physics and Astronomy Olympiad students. <a href="#teaching">More on teaching</a></p></div></div>
 <div class="it"><span>2023 to 2024</span><div><h3>IUT Photonics Research Group</h3><p>Thermoplasmonics, with Dr Rakibul Hasan Sagor.</p></div></div></section>
-<section class="s sm" id="schools"><h2>Schools and Workshops</h2>
-<div class="it"><span>2026</span><div>ICTP PWF School on Mathematics for Physics: Operators on Hilbert Spaces (online)</div></div>
-<div class="it"><span>2025</span><div>ICTP PWF School on Quantum Field Theory and the Standard Model (online)</div></div>
-<div class="it"><span>2025</span><div>ICTP PWF School on General Relativity and Cosmology (online)</div></div>
-<div class="it"><span>2024</span><div>Workshop on Quantum Information and Physics, IAS Princeton (online)</div></div>
-<div class="it"><span>2024</span><div><a href="https://drive.google.com/file/d/1kPrn-GuhFosKsZWE2jNJzpCm9ShgX-Vy/view?usp=sharing">Glimpses into the Quantum World: Information, Technology and Applications</a>, IUB, Dhaka</div></div>
-<div class="it"><span>2022</span><div><a href="#tensor-psi">1st Tensor PSI Winter School for Theoretical Physics</a>, Dhaka</div></div></section>
-<section class="s" id="tensor-psi"><h2>Tensor PSI Winter School 2022</h2>
-<p>I have had a passion for learning physics and mathematics since high school. In January 2022 I applied to the Tensor PSI Undergraduate Winter School for Theoretical Physics and got selected. About 100 students from Bangladesh and neighbouring countries applied, and selection was based on basic knowledge of quantum mechanics and quantum information. The school was organised in collaboration with the Perimeter Institute for Theoretical Physics, Canada.</p>
-<p>Our organiser and supervisor was <a href="https://www.bracu.ac.bd/about/people/tibra-ali-phd">Dr Tibra Ali</a>. For two weeks around 30 of us, with four mentors, worked through topics that are not usually covered in an undergraduate physics curriculum:</p>
-<ul><li>Symmetries, by Dr Giuseppe Sellaroli</li><li>Quantum information, by Dr Alioscia Hamma</li><li>Path integrals, by Dr Dan Wohns</li><li>Numerical methods, by Dr Aaron Szasz</li></ul>
-<div class="pics"><img src="tensor-class.jpg" alt="Winter school participants in front of a whiteboard"><img src="tensor-work.jpg" alt="Students working on tutorials in small groups"><img src="tensor-evening.jpg" alt="Winter school group at an evening gathering"></div>
-<p>It was a beautiful journey, and it gave me real motivation to keep learning. <a href="https://tensorcollege.org/tensor-psi-undergraduate-winter-school-for-theoretical-physics/">More about Tensor PSI</a></p></section>
 </div></div>
 </main>
-<style>footer{background:#000;color:#fff;border-top:1px solid light-dark(#000,#2b2f3a)}footer .w{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between;padding-block:20px}footer a{color:#fff}footer span{display:flex;flex-wrap:wrap;gap:8px 26px}</style>
+<style>#zoom{width:min(1400px,96vw);max-width:none;max-height:94vh;margin:auto;padding:0;border:0;background:#111;overflow:auto}#zoom::backdrop{background:#000c}#zoom img{width:100%}#zoom button{position:sticky;top:10px;float:right;margin:10px 10px -54px 0;z-index:1;min-height:44px;padding:0 18px;background:#000;color:#fff;border:1px solid #fff;border-radius:3px;font:inherit;cursor:pointer}
+footer{background:#000;color:#fff;border-top:1px solid light-dark(#000,#2b2f3a)}footer .w{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between;padding-block:20px}footer a{color:#fff}footer span{display:flex;flex-wrap:wrap;gap:8px 26px}</style>
 <footer id="contact"><div class="w"><div>Hasnat Mohammad Nayeem, Dhaka, Bangladesh</div><span id="foot"></span></div></footer>
 <script>
 {
@@ -277,16 +284,15 @@ const PROFILES=[ // name, link, small text, colour
   ['INSPIRE','https://inspirehep.net/authors/3233977','H.M.Nayeem.1','#1f7fbf'],
   ['Google Scholar','https://scholar.google.com/scholar?q=%22Hasnat+Mohammad+Nayeem%22','Papers and citations','#4a78d6'] // replace with your own profile link
 ];
-const D='https://drive.google.com/file/d/';
 const AWARDS=[
-  ['2024',`<a href="${D}1vEGeCXbfzXjUWnN-DXAqt3OTMpQYK5NM/view">36th position</a>, Physics Brawl. 2nd among Bangladeshi teams`],
-  ['2022',`<a href="${D}1jJWO91wYTWYVf60-XApXxv96CYlLGD88/view">8th position</a>, 13th Undergraduate National Mathematics Olympiad, Bangladesh`],
-  ['2021',`<strong><a href="${D}1mX7ZhwILcrKb-5EtYHcMhlcaszch62gY/view">Third Prize</a>, International Mathematics Competition for University Students (IMC), Bulgaria</strong>`],
-  ['2021',`<a href="${D}1QTUHTD9MqhlzjAigdcpuvIyvHPASS2Dt/view">8th position</a>, Mathematical Olympiad (University Level), Bangladesh Mathematical Society`],
+  ['2024',`36th position, Physics Brawl. 2nd among Bangladeshi teams`],
+  ['2022',`8th position, 13th Undergraduate National Mathematics Olympiad, Bangladesh`],
+  ['2021',`<strong>Third Prize, International Mathematics Competition for University Students (IMC), Bulgaria</strong>`],
+  ['2021',`8th position, Mathematical Olympiad (University Level), Bangladesh Mathematical Society`],
   ['2021','Accomplishment Award, University Physics Competition'],
   ['2020, 2021','Gold Honour, International Astronomy and Astrophysics Competition (IAAC)'],
-  ['2019',`<a href="${D}11xZRTxsF7UBAfpUhwCtZ8H8YYcsU9s-Q/view">BDPhO camper</a>, selected for the European Physics Olympiad (EuPhO) team`],
-  ['2018, 2019',`<a href="${D}1ct-UEv_M6RLJ9ZjXnCxJQAPoC4O5oSLv/view">National Winner and Camper</a>, Bangladesh Olympiad on Astronomy and Astrophysics`]
+  ['2019',`BDPhO camper, selected for the European Physics Olympiad (EuPhO) team`],
+  ['2018, 2019',`National Winner and Camper, Bangladesh Olympiad on Astronomy and Astrophysics`]
 ];
 const VIDEOS = {
  'Lie theory and geometry':[['IlqVo3sJFLE','Why study Lie theory?','Mathemaniac','4:26'],['ZRca3Ggpy_g','What is Lie theory? Here is the big picture.','Mathemaniac','21:57'],['gj4kvpy1eCE','Lie algebras visualized: why are they defined like that?','Mathemaniac','44 min'],['zIjBArHTPZ4','What is a manifold?','GeometryForPhysicists','3:51'],['GqRoiZgd6N8','Manifolds #1: Introducing Manifolds','WHYB maths','12:37'],['Tf7VwAIQCSg','Boundary term in Gauss-Bonnet','2maniac','5:55']],
@@ -301,18 +307,42 @@ $('#foot').innerHTML=`<a href="mailto:${EMAIL}">${EMAIL}</a><a href="${LINKEDIN}
 $('#ach').innerHTML=AWARDS.map(([y,t])=>`<div class="it"><span>${y}</span><div>${t}</div></div>`).join('');
 const vid=g=>`<h3 class="vh">Videos: ${g}</h3><div class="two">${VIDEOS[g].map(([i,t,c,d])=>`<div><a href="https://www.youtube.com/watch?v=${i}">${t}</a><small>${c}, ${d}</small></div>`).join('')}</div>`,G=Object.keys(VIDEOS);
 $('#vt').innerHTML=vid(G[0])+vid(G[1]);$('#vo').innerHTML=vid(G[2]);
-/* gluon lines on the chalkboard */
-const curl=(x0,x1,y)=>{let d='';for(let i=0;i<=160;i++){const t=i/160*Math.PI*2*6,x=x0+(x1-x0)*i/160-9*Math.sin(t);d+=(i?'L':'M')+x.toFixed(1)+' '+(y+10*Math.cos(t)-10).toFixed(1)}return d};
-$('#g1').setAttribute('d',curl(148,284,78));$('#g2').setAttribute('d',curl(360,496,78));
+/* default banner: a quiet curved grid, shown until banner.jpg exists */
+{let d='';const q=(x,y)=>{const a=x-1080,b=y-190,f=1-.6*Math.exp(-(a*a+b*b)/32000);return(1080+a*f).toFixed(1)+' '+(190+b*f).toFixed(1)};
+for(let x=10;x<1400;x+=34)for(let y=-20;y<=350;y+=10)d+=(y<-10?'M':'L')+q(x,y);for(let y=3;y<330;y+=34)for(let x=-10;x<=1410;x+=10)d+=(x<0?'M':'L')+q(x,y);$('#well').setAttribute('d',d)}
+
+/* pictures open larger on the page */
+const box=document.createElement('dialog');box.id='zoom';box.innerHTML='<button aria-label="Close">Close</button><img alt="">';document.body.append(box);
+document.querySelectorAll('.certs a,.shot').forEach(a=>a.onclick=e=>{if(e.ctrlKey||e.metaKey)return;e.preventDefault();const i=box.querySelector('img');i.src=a.href;i.alt=a.firstElementChild.alt;box.showModal();box.scrollTop=0});
+box.onclick=e=>{if(e.target.tagName!=='IMG')box.close()};
+
+/* files: a Drive link opens the copy uploaded beside index.html once that copy exists */
+const FILES={'1tsaeGbOIdGzmqybwCMGQiiStaMUDjgQU':'Rotation_Note.pdf','1TrYQE680TItr--VAabvKSlCEM-SR8gB_':'Quantum Field Theory - Class Note 2025.pdf'};
+document.querySelectorAll('a[href*="drive.google.com/file/d/"]').forEach(async a=>{const f=FILES[a.href.split('/d/')[1].split('/')[0]];if(!f)return;const u=encodeURIComponent(f);try{if((await fetch(u,{method:'HEAD'})).ok)a.href=u}catch{}});
+
+/* blog: posts are read from blog.txt */
+let POSTS=[],blogReady=false;
+const esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const safe=u=>/^(https?:|mailto:|#|[^:]*$)/i.test(u)?u:'#';
+const inline=t=>{const math=[];t=t.replace(/\$\$[^$]+\$\$|\$[^$\n]+\$/g,m=>'\u0001'+(math.push(m)-1)+'\u0001');
+  return esc(t).replace(/!\[([^\]]*)\]\(([^)]+)\)/g,(_,a,u)=>`<img src="${safe(u)}" alt="${a}">`).replace(/\[([^\]]+)\]\(([^)]+)\)/g,(_,a,u)=>`<a href="${safe(u)}">${a}</a>`).replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/\*([^*]+)\*/g,'<em>$1</em>').replace(/\u0001(\d+)\u0001/g,(_,i)=>esc(math[i]))};
+const body=t=>t.trim().split(/\n\s*\n/).map(b=>{const l=b.split('\n');return b.startsWith('## ')?`<h2>${inline(l[0].slice(3))}</h2>`+(l[1]?`<p>${inline(l.slice(1).join('\n'))}</p>`:''):l.every(x=>x.startsWith('- '))?`<ul>${l.map(x=>`<li>${inline(x.slice(2))}</li>`).join('')}</ul>`:`<p>${inline(b)}</p>`}).join('');
+const load=(tag,o)=>new Promise((y,n)=>document.head.append(Object.assign(document.createElement(tag),o,{onload:y,onerror:n})));
+async function maths(el){if(!/\$/.test(el.textContent))return;const k='https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/';try{load('link',{rel:'stylesheet',href:k+'katex.min.css'}).catch(()=>{});await load('script',{src:k+'katex.min.js'});await load('script',{src:k+'contrib/auto-render.min.js'});renderMathInElement(el,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false})}catch{}}
+function openPost(id){const p=POSTS.find(p=>p.id===id);$('#pt').textContent=p?p.title:'Post not found';$('#pd').textContent=p?p.date:'';$('#pb').innerHTML=p?body(p.text):'';if(p)maths($('#pb'));return p}
+fetch('blog.txt',{cache:'no-cache'}).then(x=>x.ok?x.text():'').then(t=>{
+  const seen={};POSTS=t.replace(/\r/g,'').split('\n').filter(l=>!l.startsWith('//')).join('\n').split(/^=====+\s*$/m).map(b=>{const m=b.trim().match(/^title:(.*)\n(?:date:(.*)\n)?(?:summary:(.*)\n)?([\s\S]*)$/i);if(!m)return;
+    let id='post-'+((m[2]||'').trim().toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'note');seen[id]=(seen[id]||0)+1;if(seen[id]>1)id+='-'+seen[id];return{id,title:m[1].trim(),date:(m[2]||'').trim(),sum:(m[3]||'').trim(),text:m[4]}}).filter(Boolean);
+  $('#posts').innerHTML=POSTS.map(p=>`<div class="it"><span>${esc(p.date)}</span><div><h3><a href="#${p.id}">${esc(p.title)}</a></h3>${p.sum?`<p>${inline(p.sum)}</p>`:''}</div></div>`).join('')}).catch(()=>{}).finally(()=>{blogReady=true;if(location.hash.startsWith('#post-'))route()});
 
 /* pages: every page lives in this file and the address after # picks one */
-const views=[...document.querySelectorAll('.view')],base=document.title,T={home:'','starting-physics':'Writing','self-study':'Writing',cv:'Curriculum Vitae','about-me':'About Me'};let now;
+const views=[...document.querySelectorAll('.view')],base=document.title,T={home:'','starting-physics':'Writing','self-study':'Writing',cv:'Curriculum Vitae',post:'Blog','about-me':'About Me'};let now;
 function route(){
-  const id=location.hash.slice(1)||'home',el=document.getElementById(id),page=document.getElementById('v-'+id);
+  const id=location.hash.slice(1)||'home',el=document.getElementById(id),page=document.getElementById('v-'+(id.startsWith('post-')?'post':id));if(id.startsWith('post-')&&blogReady)openPost(id);
   const v=page||(el&&el.closest('.view'))||now||$('#v-home'),n=v.id.slice(2),t=T[n]??n[0].toUpperCase()+n.slice(1);
   views.forEach(x=>x.hidden=x!==v);now=v;
-  $('#board').className='board'+(t?' in':'');$('#slogan').innerHTML=t?`<b>${t}</b>`:'<q>Life is a complex with real and imaginary parts</q><cite>Angela Suba Natarajan</cite>';
-  document.querySelectorAll('.top nav a').forEach(a=>{const on=a.hash==='#'+n||(t==='Writing'&&a.hash==='#writing');on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(on)a.parentNode.scrollLeft=a.offsetLeft-120});
+  $('#board').classList.toggle('in',!!t);$('#slogan').innerHTML=t?(/^(starting|self|post|cv)/.test(n)?'':`<h1>${t}</h1>`):'<q>Life is a complex with real and imaginary parts</q><cite>Angela Suba Natarajan</cite>';
+  document.querySelectorAll('.top nav a').forEach(a=>{const on=a.hash==='#'+n||(t==='Writing'&&a.hash==='#writing')||(t==='Blog'&&a.hash==='#blog');on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(on)a.parentNode.scrollLeft=a.offsetLeft-120});
   document.title=t?t+' | '+base:base;
   if(el&&!page)el.scrollIntoView();else scrollTo(0,0);
 }
