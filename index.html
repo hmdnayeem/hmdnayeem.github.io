@@ -8,12 +8,12 @@
 <meta name="description" content="Hasnat Mohammad Nayeem, theoretical physics, University of Dhaka. Quantum field theory, effective field theory and quantum effects in gravity.">
 <style>
 /* LaTeX fonts: Computer Modern Roman for text, Computer Modern Sans Bold for everything bold. Bangla: Kalpurush */
-@font-face{font-family:"CM Roman";src:url(fonts/cmu-serif.woff2) format("woff2");font-display:swap;unicode-range:U+0-24F,U+2B0-3FF,U+1E00-1FFF,U+2010-2027,U+2030-22FF}
-@font-face{font-family:"CM Roman";src:url(fonts/cmu-serif-italic.woff2) format("woff2");font-display:swap;font-style:italic;unicode-range:U+0-24F,U+2B0-3FF,U+1E00-1FFF,U+2010-2027,U+2030-22FF}
-@font-face{font-family:"CM Sans";src:url(fonts/cmu-sans-bold.woff2) format("woff2");font-display:swap;font-weight:700;unicode-range:U+0-24F,U+2B0-3FF,U+1E00-1FFF,U+2010-2027,U+2030-22FF}
-@font-face{font-family:"CM Sans";src:url(fonts/cmu-sans-bold-italic.woff2) format("woff2");font-display:swap;font-weight:700;font-style:italic;unicode-range:U+0-24F,U+2B0-3FF,U+1E00-1FFF,U+2010-2027,U+2030-22FF}
-@font-face{font-family:"LM Math";src:url(fonts/lm-math.woff2) format("woff2");font-display:swap;unicode-range:U+2202,U+2260,U+2283,U+2032,U+221D}
-@font-face{font-family:"Kalpurush";src:url(fonts/kalpurush.woff2) format("woff2");font-display:swap;size-adjust:112%;unicode-range:U+964-965,U+980-9FF,U+200B-200D,U+25CC}
+@font-face{font-family:"CM Roman";src:url(cmu-serif.woff2) format("woff2");font-display:swap;unicode-range:U+0-24F,U+2B0-3FF,U+1E00-1FFF,U+2010-2027,U+2030-22FF}
+@font-face{font-family:"CM Roman";src:url(cmu-serif-italic.woff2) format("woff2");font-display:swap;font-style:italic;unicode-range:U+0-24F,U+2B0-3FF,U+1E00-1FFF,U+2010-2027,U+2030-22FF}
+@font-face{font-family:"CM Sans";src:url(cmu-sans-bold.woff2) format("woff2");font-display:swap;font-weight:700;unicode-range:U+0-24F,U+2B0-3FF,U+1E00-1FFF,U+2010-2027,U+2030-22FF}
+@font-face{font-family:"CM Sans";src:url(cmu-sans-bold-italic.woff2) format("woff2");font-display:swap;font-weight:700;font-style:italic;unicode-range:U+0-24F,U+2B0-3FF,U+1E00-1FFF,U+2010-2027,U+2030-22FF}
+@font-face{font-family:"LM Math";src:url(lm-math.woff2) format("woff2");font-display:swap;unicode-range:U+2202,U+2260,U+2283,U+2032,U+221D}
+@font-face{font-family:"Kalpurush";src:url(kalpurush.woff2) format("woff2");font-display:swap;size-adjust:112%;unicode-range:U+964-965,U+980-9FF,U+200B-200D,U+25CC}
 :root{--text:"CM Roman","LM Math",Kalpurush,"Latin Modern Roman",Georgia,serif;--bold:"CM Sans","LM Math",Kalpurush,"Latin Modern Sans",Arial,sans-serif}
 h1,h2,h3,b,strong{font-family:var(--bold);font-weight:700}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#1b1f24,#f0f0f3);--soft:light-dark(#4f5660,#b4b8c4);--line:light-dark(#dfe3e9,#2b2f3a);--head:light-dark(#073763,#a9cdf5);--link:light-dark(#0b4fae,#8fbcff);--btn:light-dark(#0c0234,#3b35a0);--tint:light-dark(#eef3faD0,#10131cD0);--grid:light-dark(#eef2f6,#151a24);--warp:light-dark(#5b8fd6,#6fa3ff);--card:light-dark(#ffffffE6,#07080cE6)}
@@ -62,7 +62,7 @@ sub,sup{line-height:0;font-size:.72em}
 .prof{padding-block:28px 38px}.prof ul{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.prof li a{display:block;border:1px solid var(--line);border-top:5px solid var(--c);padding:11px 16px;text-decoration:none;color:var(--ink);height:100%;background:var(--card);border-radius:0 0 4px 4px;transition:border-color .2s}.prof li a:hover{border-color:var(--c)}.prof b{display:block;font-size:20px}.prof small{font-size:16px;color:var(--soft);overflow-wrap:anywhere}
 @media(max-width:820px){.hi,.ri{grid-template-columns:minmax(0,1fr)}.hi>img{max-width:420px}.prof ul{grid-template-columns:1fr 1fr}}
 </style>
-<section class="w hi"><img src="img/portrait.jpg" alt="Hasnat Mohammad Nayeem in front of a flowering bougainvillea"><div>
+<section class="w hi"><img src="portrait.jpg" alt="Hasnat Mohammad Nayeem in front of a flowering bougainvillea"><div>
 <h1><span>Hi I'm</span> Hasnat Mohammad Nayeem</h1>
 <p>I am an M.Sc. student of Theoretical Physics at the University of Dhaka. I completed my B.Sc. in EEE at the Islamic University of Technology. <strong>I work on quantum field theory, effective field theory, and quantum effects in gravity.</strong> My two papers so far are on first-order formulations of QCD and of hidden local symmetry.</p>
 <p>I have a deep passion for rigorous mathematics and problem solving, sparked by years in the Olympiad circuit. I am Academic Coordinator and Mentor of the Bangladesh Physics Olympiad (BDPhO) and Academic Mentor of the Bangladesh Olympiad on Astronomy and Astrophysics (BDOAA).</p>
@@ -229,7 +229,7 @@ main{padding-bottom:26px}#v-home{margin-bottom:-26px}
 <p>আবেগী ও উৎসুক পোলাপান: যারা চা কফি খেতে খেতে ফিজিক্স পড়তে চাও তোমরা পপুলার সায়েন্সের ফিজিক্স পড়লেই ভালো হবে সাথে সায়েন্স ফিকশনের মজার মজার স্টোরি ব্ল্যাকহোল থেকে Wormhole হয় ইত্যাদি। এসব ব্যাকগ্রাউন্ড থেকে যারা ফিজিক্স পড়ার আগ্রহ জন্মাবে তোমাদের জন্যে ফিজিক্স পড়াশোনা কন্টিনিউ করাটা জাহান্নাম ও হতে পারে আগে শিউর হয়ে নিও ফিজিক্স একচুয়ালি ধারণ করতে পারবে কিনা। আমি এই সাইডকে ছোট করছিনা, পপ সায়েন্স ও সায়েন্স ফিকশন পড়ে অনেকেই ফিজিক্সে আসে কিন্তু এটাও আগে থেকে জানতে হবে পপ সায়েন্সের ল্যাংগুয়েজ ও ফিজিক্স ফরমালি পড়ার ল্যাংগুয়েজ সেইম না এটা এক্সসেপ্ট করে সামনে আগাতে পারলে লাইফ ইজিয়ার হবে।</p>
 <p>সবশেষে এটা কোন ফরমাল আলাপ আলোচনা না৷ যারা শুধু জানতে চায় ফিজিক্স কিভাবে পড়াশোনা করব তাদের জন্যে এই ছোট্ট আলোচনা। আমি কাউকে Demotivate করতে চাই না কিন্তু আগে তুমি পুরোপুরি শিউর হও ফিজিক্স এর প্রতি আগ্রহ আছে কিনা নাকি পুরোটাই ইমোশনাল আলাপ। পরে মারা খেলে কুলকিনারা পাবানা৷ এই আলোচনা শুধুমাত্র যারা অন্য সাবজেক্ট বা ডিপার্টমেন্টে পড়ে ফিজিক্স পড়তে চায় তাদের জন্যে।</p>
 </article></div>
-<div class="view" id="v-cv" hidden><div class="cv"><p><a class="btn" href="CV_Hasnat.pdf">Download as PDF</a></p><img src="img/cv-1.png" alt="CV of Hasnat Mohammad Nayeem, page 1: research interests, education, publications and research experience"><img src="img/cv-2.png" alt="CV page 2: talks, schools, honors, teaching and skills"></div></div>
+<div class="view" id="v-cv" hidden><div class="cv"><p><a class="btn" href="CV_Hasnat.pdf">Download as PDF</a></p><img src="cv-1.png" alt="CV of Hasnat Mohammad Nayeem, page 1: research interests, education, publications and research experience"><img src="cv-2.png" alt="CV page 2: talks, schools, honors, teaching and skills"></div></div>
 
 <div class="view" id="v-about-me" hidden><div class="w">
 <section class="s"><h2>My Background</h2><p>Hello, I'm Hasnat Mohammad Nayeem. I completed my B.Sc. in Electrical and Electronic Engineering at the Islamic University of Technology and moved to theoretical physics for my M.Sc. at the University of Dhaka.</p>
@@ -261,7 +261,7 @@ main{padding-bottom:26px}#v-home{margin-bottom:-26px}
 <p>I have had a passion for learning physics and mathematics since high school. In January 2022 I applied to the Tensor PSI Undergraduate Winter School for Theoretical Physics and got selected. About 100 students from Bangladesh and neighbouring countries applied, and selection was based on basic knowledge of quantum mechanics and quantum information. The school was organised in collaboration with the Perimeter Institute for Theoretical Physics, Canada.</p>
 <p>Our organiser and supervisor was <a href="https://www.bracu.ac.bd/about/people/tibra-ali-phd">Dr Tibra Ali</a>. For two weeks around 30 of us, with four mentors, worked through topics that are not usually covered in an undergraduate physics curriculum:</p>
 <ul><li>Symmetries, by Dr Giuseppe Sellaroli</li><li>Quantum information, by Dr Alioscia Hamma</li><li>Path integrals, by Dr Dan Wohns</li><li>Numerical methods, by Dr Aaron Szasz</li></ul>
-<div class="pics"><img src="img/tensor-class.jpg" alt="Winter school participants in front of a whiteboard"><img src="img/tensor-work.jpg" alt="Students working on tutorials in small groups"><img src="img/tensor-evening.jpg" alt="Winter school group at an evening gathering"></div>
+<div class="pics"><img src="tensor-class.jpg" alt="Winter school participants in front of a whiteboard"><img src="tensor-work.jpg" alt="Students working on tutorials in small groups"><img src="tensor-evening.jpg" alt="Winter school group at an evening gathering"></div>
 <p>It was a beautiful journey, and it gave me real motivation to keep learning. <a href="https://tensorcollege.org/tensor-psi-undergraduate-winter-school-for-theoretical-physics/">More about Tensor PSI</a></p></section>
 </div></div>
 </main>
