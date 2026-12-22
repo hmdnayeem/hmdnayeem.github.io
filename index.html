@@ -37,15 +37,16 @@ sub,sup{line-height:0;font-size:.72em}
 <nav aria-label="Main"><a href="#home">Home</a><a href="#research">Research</a><a href="#teaching">Teaching</a><a href="#writing">Writing</a><a href="#about-me">About Me</a><a href="#experiences">Experiences</a><a href="#blog">Blog</a></nav><button id="mode" aria-label="Switch between day and night mode"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path class="moon" d="M20 14.5A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/><g class="sun"><circle cx="12" cy="12" r="4.200"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></g></svg></button></div></header>
 
 <style>
-.board{position:relative;background:#171717;color:#fff;overflow:hidden;display:grid;align-items:center;height:330px;border-bottom:1px solid light-dark(#171717,#2b2f3a)}.board.in{height:230px}
+.board{position:relative;background:#171717;color:#fff;overflow:hidden;display:grid;align-items:center;height:290px;border-bottom:1px solid light-dark(#171717,#2b2f3a)}.board.in{height:230px}
 .board svg{position:absolute;left:calc(50% - 700px);top:0;width:1400px;height:330px;max-width:none;opacity:.5;display:none}.board text{font:italic 400 32px var(--text);fill:#fff}
 #pic{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 66%}
 .board::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#141414e8,#141414d0 48%,#14141400 68%)}
 .board blockquote{position:relative;z-index:1;margin:0;padding:0 28px;width:min(1010px,58%);font:400 clamp(17px,1.62vw,29px)/1.4 var(--text)}.board blockquote p{margin:0}.board cite{display:block;margin-top:8px;font-size:.8em;color:#d5d5d5}
 .board .t{color:#6ec3cf}.board .r{color:#f08080}.board .y{color:#e8f03a}
-.board.formulas{background:light-dark(#1f2422,transparent)}.board.formulas svg{display:block}.board.formulas #pic,.board.formulas::after{display:none}
+@media(max-width:1000px){#pic{object-position:50% 100%}}
+.board.formulas{height:330px;background:light-dark(#1f2422,transparent)}.board.formulas svg{display:block}.board.formulas #pic,.board.formulas::after{display:none}
 .board.formulas blockquote{width:auto;max-width:850px;margin:auto;text-align:center;font-size:24px;line-height:1.38;text-wrap:balance;--sh:light-dark(#1f2422,#000);text-shadow:0 0 6px var(--sh),0 0 12px var(--sh),0 0 18px var(--sh),0 0 28px var(--sh)}
-@media(max-width:760px){.board{height:270px}.board.in{height:190px}.board blockquote,.board.formulas blockquote{width:auto;padding:0 20px;font-size:17px;line-height:1.32}.board::after{background:#141414b0}.board #pic{inset:auto auto 0 -45%;width:160%;height:130%;object-position:50% 100%}.board.formulas svg{display:none}}
+@media(max-width:760px){.board{height:270px}.board.in{height:190px}.board blockquote,.board.formulas blockquote{width:auto;padding:0 20px;font-size:17px;line-height:1.32}.board::after{background:#141414b0}.board #pic{inset:auto auto 0 -45%;width:160%;height:165%;object-position:50% 100%}.board.formulas svg{display:none}}
 #slogan{padding-top:18px}#slogan h1{font-size:clamp(34px,5vw,50px);line-height:1.1}#slogan q{font:italic 400 clamp(22px,2.7vw,31px)/1.3 var(--text);display:block;text-align:center;text-wrap:balance}#slogan cite{display:block;text-align:center;color:var(--soft)}#slogan:empty{display:none}
 </style>
 <div class="board" id="board">
@@ -99,7 +100,7 @@ main{padding-bottom:26px}#v-home{margin-bottom:-26px}
 @media(max-width:700px){.it{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}.pics{grid-template-columns:1fr}.s>h2{font-size:27px}}
 </style>
 <div class="view" id="v-research" hidden><div class="w">
-<nav class="jump" aria-label="On this page"><a href="#publications">Publications</a><a href="#projects">Research projects</a><a href="#internship">Research internship</a><a href="#activities">Research activities</a><a href="#schools">Schools and workshops</a><a href="#tensor-psi">Tensor PSI</a></nav>
+<nav class="jump" aria-label="On this page"><a href="#publications">Publications</a><a href="#projects">Research projects</a><a href="#internship">Research internship</a><a href="#activities">Research activities</a><a href="#schools">Schools and workshops</a></nav>
 <section class="s" id="publications"><h2>Publications</h2>
 <div class="it"><span>December 2026</span><div><h3>First-Order Hidden Local Symmetry Beyond the Classical Level</h3><p class="by"><strong>H. M. Nayeem</strong>, A. Momen, M. T. A. Khan</p><p><a href="https://arxiv.org/pdf/2612.02292">PDF</a>, <a href="https://arxiv.org/abs/2612.02292">arXiv:2612.02292</a> [hep-th]</p></div></div>
 <div class="it"><span>November 2026</span><div><h3>Quark-Loop Corrections and Auxiliary Field-Strength Mixing in First-Order QCD</h3><p class="by"><strong>H. M. Nayeem</strong></p><p><a href="https://arxiv.org/pdf/2611.34421">PDF</a>, <a href="https://arxiv.org/abs/2611.34421">arXiv:2611.34421</a> [hep-th]</p></div></div></section>
@@ -129,7 +130,9 @@ main{padding-bottom:26px}#v-home{margin-bottom:-26px}
 <div class="it"><span>2024</span><div>Workshop on Quantum Information and Physics, IAS Princeton (online)</div></div>
 <div class="it"><span>2024</span><div>Glimpses into the Quantum World: Information, Technology and Applications, IUB, Dhaka</div></div>
 <div class="it"><span>2022</span><div><a href="#tensor-psi">1st Tensor PSI Winter School for Theoretical Physics</a>, Dhaka</div></div></section>
-<section class="s" id="tensor-psi"><h2>Tensor PSI Winter School 2022</h2>
+</div></div>
+
+<div class="view" id="v-tensor-psi" hidden><div class="w"><section class="s" style="padding-top:18px"><p><a href="#schools">Back to Schools and Workshops</a></p><h2>Tensor PSI Winter School 2022</h2>
 <p>I have had a passion for learning physics and mathematics since high school. In January 2022 I applied to the Tensor PSI Undergraduate Winter School for Theoretical Physics and got selected. About 100 students from Bangladesh and neighbouring countries applied, and selection was based on basic knowledge of quantum mechanics and quantum information. The school was organised in collaboration with the Perimeter Institute for Theoretical Physics, Canada.</p>
 <p>Our organiser and supervisor was <a href="https://www.bracu.ac.bd/about/people/tibra-ali-phd">Dr Tibra Ali</a>. For two weeks around 30 of us, with four mentors, worked through topics that are not usually covered in an undergraduate physics curriculum:</p>
 <ul><li>Symmetries, by Dr Giuseppe Sellaroli</li><li>Quantum information, by Dr Alioscia Hamma</li><li>Path integrals, by Dr Dan Wohns</li><li>Numerical methods, by Dr Aaron Szasz</li></ul>
@@ -275,10 +278,30 @@ main{padding-bottom:26px}#v-home{margin-bottom:-26px}
 </div></div>
 
 <div class="view" id="v-experiences" hidden><div class="w">
-<section class="s sm"><h2>Experience</h2>
-<div class="it"><span>2026</span><div><h3>Project Coach, CERN Beamline for Schools</h3><p>Team Konatori-135, top 50 of 712 proposals.</p></div></div>
-<div class="it"><span>2020 to present</span><div><h3>Coordinator and mentor, BDPhO and BDOAA</h3><p>Training Bangladesh's Physics and Astronomy Olympiad students. <a href="#teaching">More on teaching</a></p></div></div>
-<div class="it"><span>2023 to 2024</span><div><h3>IUT Photonics Research Group</h3><p>Thermoplasmonics, with Dr Rakibul Hasan Sagor.</p></div></div></section>
+<style>.xp h3{color:light-dark(#a3203f,#ffb86b)}.xp .it:last-child{padding-bottom:4px}.cols{columns:2;column-gap:40px}.cols li{break-inside:avoid}@media(max-width:700px){.cols{columns:1}}</style>
+<nav class="jump" aria-label="On this page"><a href="#student-mentorship">Student mentorship</a><a href="#olympiad-mentorship">Olympiad mentorship</a><a href="#other-activities">Other activities</a><a href="#sessions">Sessions taken</a><a href="#research-group">Research group</a></nav>
+<section class="s xp" id="student-mentorship"><h2>Student Mentorship</h2>
+<div class="it"><span>2026</span><div><h3>Project Coach, CERN Beamline for Schools</h3><p>I coached Team Konatori-135, which finished in the top 50 of 712 proposals from 89 countries (<a href="https://beamlineforschools.cern/wp-content/uploads/2026/05/BL4S_all-winners_2026.pdf">shortlisted award</a>). <a href="#teaching">About the project</a></p></div></div>
+</section>
+<section class="s xp" id="olympiad-mentorship"><h2>Olympiad Mentorship</h2>
+<div class="it"><span>2020 to present</span><div><h3>Academic Coordinator and Mentor, Bangladesh Physics Olympiad (BDPhO)</h3><ul><li>Since 2021, I have moderated and set problems for the regional and national rounds.</li><li>I teach classes at the national camps and mark scripts.</li><li>I mentor the students at the IPhO camp, where the Bangladesh team for the International Physics Olympiad is prepared.</li></ul></div></div>
+<div class="it"><span>2020 to present</span><div><h3>Mentor, Bangladesh Olympiad on Astronomy and Astrophysics (BDOAA)</h3><ul><li>I set problems and teach at the IOAA camps.</li><li>I supervised the Bangladesh team at IOAA 2021, which won 1 bronze medal and 4 honourable mentions.</li></ul></div></div>
+</section>
+<section class="s xp" id="other-activities"><h2>Other Activities</h2>
+<div class="it"><span>Problem setting</span><div><h3>Physics Problem Setter, Gonitzoggo</h3><p>An online problem-solving platform.</p></div></div>
+<div class="it"><span>Science club</span><div><h3>Co-founder and Mentor, Cumilla Zilla School Science Club</h3></div></div>
+<div class="it"><span>University</span><div><h3>Executive Member, IUT Al-Fazari Interstellar Society</h3></div></div>
+<div class="it"><span>Contributor</span><div><h3>School science and math clubs</h3><ul class="cols"><li>Nawab Faizunnesa Girls' High School, Cumilla</li><li>Rajuk Uttara Science and Math Club</li><li>Viqarunnisa Science Club</li><li>Amratoli Math Club</li></ul></div></div>
+</section>
+<section class="s xp" id="sessions"><h2>Sessions Taken</h2>
+<p>Science and Olympiad sessions I have taken at schools and colleges across Bangladesh.</p>
+<div class="it"><span>Cadet colleges</span><div><h3>Four cadet colleges</h3><ul class="cols"><li>Cumilla Cadet College</li><li>Feni Girls' Cadet College (three times)</li><li>Joypurhat Girls' Cadet College</li><li>Mirzapur Cadet College</li></ul></div></div>
+<div class="it"><span>Schools and colleges</span><div><h3>Zilla schools and other institutions</h3><ul class="cols"><li>Bogura Zilla School</li><li>Kushtia Zilla School</li><li>Noakhali Zilla School</li><li>Brahmanbaria Government College</li><li>Saidpur Cantonment Public School and College</li></ul><p>And others.</p></div></div>
+<div class="it"><span>Rural areas</span><div><h3>Science and math education in villages</h3><p>Sessions in rural village areas to promote science and math education.</p></div></div>
+</section>
+<section class="s xp" id="research-group"><h2>Research Group</h2>
+<div class="it"><span>2023 to 2024</span><div><h3>IUT Photonics Research Group</h3><p>Thermoplasmonics, with Dr Rakibul Hasan Sagor.</p></div></div>
+</section>
 </div></div>
 </main>
 <style>#zoom{width:min(1400px,96vw);max-width:none;max-height:94vh;margin:auto;padding:0;border:0;background:#111;overflow:auto}#zoom::backdrop{background:#000c}#zoom img{width:100%}#zoom button{position:sticky;top:10px;float:right;margin:10px 10px -54px 0;z-index:1;min-height:44px;padding:0 18px;background:#000;color:#fff;border:1px solid #fff;border-radius:3px;font:inherit;cursor:pointer}
@@ -345,16 +368,16 @@ fetch('blog.txt',{cache:'no-cache'}).then(x=>x.ok?x.text():'').then(t=>{
   $('#posts').innerHTML=POSTS.map(p=>`<div class="it"><span>${esc(p.date)}</span><div><h3><a href="#${p.id}">${esc(p.title)}</a></h3>${p.sum?`<p>${inline(p.sum)}</p>`:''}</div></div>`).join('')}).catch(()=>{}).finally(()=>{blogReady=true;if(location.hash.startsWith('#post-'))route()});
 
 /* top of the Home page: 'formulas' or 'photo' */
-const HOME_BANNER='formulas';
+const HOME_BANNER='photo';
 
 /* pages: every page lives in this file and the address after # picks one */
-const views=[...document.querySelectorAll('.view')],base=document.title,T={home:'','starting-physics':'Writing','self-study':'Writing',cv:'Curriculum Vitae',post:'Blog','about-me':'About Me'};let now;
+const views=[...document.querySelectorAll('.view')],base=document.title,T={home:'','starting-physics':'Writing','self-study':'Writing',cv:'Curriculum Vitae',post:'Blog','about-me':'About Me','tensor-psi':'Research'};let now;
 function route(){
   const id=location.hash.slice(1)||'home',el=document.getElementById(id),page=document.getElementById('v-'+(id.startsWith('post-')?'post':id));if(id.startsWith('post-')&&blogReady)openPost(id);
   const v=page||(el&&el.closest('.view'))||now||$('#v-home'),n=v.id.slice(2),t=T[n]??n[0].toUpperCase()+n.slice(1);
   views.forEach(x=>x.hidden=x!==v);now=v;
-  $('#board').classList.toggle('in',!!t);$('#board').classList.toggle('formulas',!t&&HOME_BANNER==='formulas');$('#slogan').innerHTML=t?(/^(starting|self|post|cv)/.test(n)?'':`<h1>${t}</h1>`):'';
-  document.querySelectorAll('.top nav a').forEach(a=>{const on=a.hash==='#'+n||(t==='Writing'&&a.hash==='#writing')||(t==='Blog'&&a.hash==='#blog');on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(on)a.parentNode.scrollLeft=a.offsetLeft-120});
+  $('#board').classList.toggle('in',!!t);$('#board').classList.toggle('formulas',!t&&HOME_BANNER==='formulas');$('#slogan').innerHTML=t?(/^(starting|self|post|cv|tensor)/.test(n)?'':`<h1>${t}</h1>`):'';
+  document.querySelectorAll('.top nav a').forEach(a=>{const on=a.hash==='#'+n||(t==='Writing'&&a.hash==='#writing')||(t==='Blog'&&a.hash==='#blog')||(t==='Research'&&a.hash==='#research');on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(on)a.parentNode.scrollLeft=a.offsetLeft-120});
   document.title=t?t+' | '+base:base;
   if(el&&!page)el.scrollIntoView();else scrollTo(0,0);
 }
