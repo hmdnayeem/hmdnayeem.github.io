@@ -37,18 +37,26 @@ sub,sup{line-height:0;font-size:.72em}
 <nav aria-label="Main"><a href="#home">Home</a><a href="#research">Research</a><a href="#teaching">Teaching</a><a href="#writing">Writing</a><a href="#about-me">About Me</a><a href="#experiences">Experiences</a><a href="#blog">Blog</a></nav><button id="mode" aria-label="Switch between day and night mode"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path class="moon" d="M20 14.5A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/><g class="sun"><circle cx="12" cy="12" r="4.200"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></g></svg></button></div></header>
 
 <style>
-.board{position:relative;background:#171717;overflow:hidden;height:min(56.4vw,330px);border-bottom:1px solid light-dark(#171717,#2b2f3a)}.board.in{height:clamp(120px,19vw,230px)}
-.board svg{position:absolute;inset:0;width:100%;height:100%;opacity:.3}.board.has svg{display:none}
-#fill{position:absolute;inset:-120px;width:calc(100% + 240px);height:calc(100% + 240px);max-width:none;object-fit:cover;object-position:50% 45%;filter:blur(60px) saturate(0) brightness(.75)}.board.in #fill,.board:not(.has) #fill{display:none}
-#pic{position:relative;display:block;height:100%;width:auto;max-width:none;margin:auto;opacity:0}.board.has #pic{opacity:1}.board.in #pic{width:100%;object-fit:cover;object-position:50% 66%}
-@media(min-width:1000px){.board:not(.in) #pic{-webkit-mask:linear-gradient(90deg,#0000,#000 2.5%,#000 97.5%,#0000);mask:linear-gradient(90deg,#0000,#000 2.5%,#000 97.5%,#0000)}}
+.board{position:relative;background:#171717;color:#fff;overflow:hidden;display:grid;align-items:center;height:330px;border-bottom:1px solid light-dark(#171717,#2b2f3a)}.board.in{height:230px}
+.board svg{position:absolute;left:calc(50% - 700px);top:0;width:1400px;height:330px;max-width:none;opacity:.5;display:none}.board text{font:italic 400 32px var(--text);fill:#fff}
+#pic{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 66%}
+.board::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#141414e8,#141414d0 48%,#14141400 68%)}
+.board blockquote{position:relative;z-index:1;margin:0;padding:0 28px;width:min(1010px,58%);font:400 clamp(17px,1.62vw,29px)/1.4 var(--text)}.board blockquote p{margin:0}.board cite{display:block;margin-top:8px;font-size:.8em;color:#d5d5d5}
+.board .t{color:#6ec3cf}.board .r{color:#f08080}.board .y{color:#e8f03a}
+.board.formulas{background:light-dark(#1f2422,transparent)}.board.formulas svg{display:block}.board.formulas #pic,.board.formulas::after{display:none}
+.board.formulas blockquote{width:auto;max-width:850px;margin:auto;text-align:center;font-size:24px;line-height:1.38;text-wrap:balance;--sh:light-dark(#1f2422,#000);text-shadow:0 0 6px var(--sh),0 0 12px var(--sh),0 0 18px var(--sh),0 0 28px var(--sh)}
+@media(max-width:760px){.board{height:270px}.board.in{height:190px}.board blockquote,.board.formulas blockquote{width:auto;padding:0 20px;font-size:17px;line-height:1.32}.board::after{background:#141414b0}.board #pic{inset:auto auto 0 -45%;width:160%;height:130%;object-position:50% 100%}.board.formulas svg{display:none}}
 #slogan{padding-top:18px}#slogan h1{font-size:clamp(34px,5vw,50px);line-height:1.1}#slogan q{font:italic 400 clamp(22px,2.7vw,31px)/1.3 var(--text);display:block;text-align:center;text-wrap:balance}#slogan cite{display:block;text-align:center;color:var(--soft)}#slogan:empty{display:none}
 </style>
 <div class="board" id="board">
 <!-- To change this background, upload a picture named banner.jpg (or banner.png) next to index.html -->
-<svg viewBox="0 0 1400 330" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path id="well" fill="none" stroke="#9fb6d8" stroke-width="1"/></svg>
-<img id="fill" alt=""><img id="pic" src="banner.jpg" alt="" onload="this.parentNode.classList.add('has');document.getElementById('fill').src=this.src" onerror="this.onerror=null;this.src='banner.png'">
-</div>
+<svg viewBox="0 0 1400 330" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><filter id="ch" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence baseFrequency=".7" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter></defs>
+<g filter="url(#ch)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><g transform="translate(-100 -16)"><path id="g1"/><path id="g2"/><circle cx="322" cy="70" r="38"/><path d="M316 26l12 6-11 8M328 102l-12 6 11 8"/></g>
+<g transform="translate(62)"><path d="M1065 172.7L1067 188.3L1070 202.1L1073 214.1L1076 224.5L1078 233.3L1081 240.8L1084 247.0L1086 251.9L1089 255.8L1092 258.6L1095 260.6L1097 261.7L1100 262.0L1103 261.7L1105 260.8L1108 259.4L1111 257.5L1114 255.3L1116 252.7L1119 249.9L1122 247.0L1124 243.9L1127 240.7L1130 237.5L1133 234.3L1135 231.2L1138 228.2L1141 225.3L1144 222.6L1146 220.1L1149 217.8L1152 215.8L1154 214.1L1157 212.6L1160 211.5L1163 210.7L1165 210.2L1168 210.0L1171 210.2L1173 210.7L1176 211.5L1179 212.6L1182 214.1L1184 215.8L1187 217.8L1190 220.1L1192 222.6L1195 225.3L1198 228.2L1201 231.2L1203 234.3L1206 237.5L1209 240.7L1212 243.9L1214 247.0L1217 249.9L1220 252.7L1222 255.3L1225 257.5L1228 259.4L1231 260.8L1233 261.7L1236 262.0L1239 261.7L1241 260.6L1244 258.6L1247 255.8L1250 251.9L1252 247.0L1255 240.8L1258 233.3L1260 224.5L1263 214.1L1266 202.1L1269 188.3L1271 172.7M1168 268V130m-6 10 6-12 6 12M1048 268h240m-11-6 12 6-12 6"/><circle cx="1168" cy="202" r="7" fill="#fff"/></g>
+</g>
+<g filter="url(#ch)"><text x="92" y="206">F<tspan font-size="22" dy="9">0</tspan><tspan dy="-9"> = F + z f(A)</tspan></text><text x="92" y="274">β<tspan font-size="22" dy="9">0</tspan><tspan dy="-9"> ⊃ − (4/3) T</tspan><tspan font-size="22" dy="9">F</tspan><tspan dy="-9"> n</tspan><tspan font-size="22" dy="9">f</tspan></text><text class="c" x="940" y="66">Tr e<tspan font-size="22" dy="-13">−tD</tspan><tspan dy="13"> ~ Σ t</tspan><tspan font-size="22" dy="-13">(n−d)/2</tspan><tspan dy="13"> a</tspan><tspan font-size="22" dy="9">n</tspan></text><text class="c" x="450" y="300">∂<tspan font-size="22" dy="9">μ</tspan><tspan dy="-9"> J</tspan><tspan font-size="22" dy="-13">μ5</tspan><tspan dy="13"> ≠ 0</tspan></text><text class="c" x="700" y="300">S = A / 4G + c log A</text><text class="c" x="560" y="44">D<tspan font-size="22" dy="9">μ</tspan><tspan dy="-9"> = ∂</tspan><tspan font-size="22" dy="9">μ</tspan><tspan dy="-9"> − i g A</tspan><tspan font-size="22" dy="9">μ</tspan></text></g></svg>
+<img id="pic" src="banner.jpg" alt="" onerror="this.onerror=null;this.src='banner.png'">
+<blockquote><p>I am going to give what I will call an <em class="t">elementary</em> demonstration. But <span class="t">elementary</span> does not mean easy to understand. <span class="t">Elementary</span> means that <span class="r">very little</span> is required to know ahead of time in order to understand it, except to have an <span class="y">infinite amount of intelligence</span>.</p><cite>Richard Feynman</cite></blockquote></div>
 <div id="slogan" class="w"></div>
 
 <main>
@@ -80,6 +88,7 @@ sub,sup{line-height:0;font-size:.72em}
 .s{padding-block:20px 4px}.s>h2{font-size:31px;color:var(--head);border-bottom:5px solid var(--line);padding-bottom:6px;margin-bottom:14px}.s p,.s li{max-width:52em}
 .it{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:0 24px;padding-bottom:11px;margin-bottom:11px;border-bottom:1px solid var(--line)}.it:last-child{border:0;margin-bottom:0}.it>span{color:var(--soft);padding-top:2px}.it h3{font-size:20.5px;margin-bottom:3px}.it .by{color:var(--soft);margin-bottom:.25em}.it ul{margin:.15em 0 .35em;padding-left:20px}.it li{margin-bottom:2px}.it p{margin-bottom:.3em}
 #projects .it,#publications .it{border:0;margin:0;padding-bottom:18px;position:relative}#projects .it>div,#publications .it>div{border-left:2px solid var(--line);padding-left:26px;margin-bottom:-18px;padding-bottom:18px;position:relative}
+#publications h3,#projects h3{color:light-dark(#a3203f,#ffb86b)}
 #projects .it>div::before,#publications .it>div::before{content:"";position:absolute;left:-8px;top:5px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--warp)}
 .sm .it{padding-bottom:7px;margin-bottom:7px}
 .nums{display:flex;flex-wrap:wrap;gap:12px 44px;list-style:none!important;padding:0!important;margin:6px 0!important}.nums b{display:block;font-size:36px;line-height:1.2;color:var(--head)}
@@ -308,9 +317,8 @@ $('#foot').innerHTML=`<a href="mailto:${EMAIL}">${EMAIL}</a><a href="${LINKEDIN}
 $('#ach').innerHTML=AWARDS.map(([y,t])=>`<div class="it"><span>${y}</span><div>${t}</div></div>`).join('');
 const vid=g=>`<h3 class="vh">Videos: ${g}</h3><div class="two">${VIDEOS[g].map(([i,t,c,d])=>`<div><a href="https://www.youtube.com/watch?v=${i}">${t}</a><small>${c}, ${d}</small></div>`).join('')}</div>`,G=Object.keys(VIDEOS);
 $('#vt').innerHTML=vid(G[0])+vid(G[1]);$('#vo').innerHTML=vid(G[2]);
-/* default banner: a quiet curved grid, shown until banner.jpg exists */
-{let d='';const q=(x,y)=>{const a=x-1080,b=y-190,f=1-.6*Math.exp(-(a*a+b*b)/32000);return(1080+a*f).toFixed(1)+' '+(190+b*f).toFixed(1)};
-for(let x=10;x<1400;x+=34)for(let y=-20;y<=350;y+=10)d+=(y<-10?'M':'L')+q(x,y);for(let y=3;y<330;y+=34)for(let x=-10;x<=1410;x+=10)d+=(x<0?'M':'L')+q(x,y);$('#well').setAttribute('d',d)}
+const curl=(x0,x1,y)=>{let d='';for(let i=0;i<=160;i++){const t=i/160*Math.PI*2*6,x=x0+(x1-x0)*i/160-9*Math.sin(t);d+=(i?'L':'M')+x.toFixed(1)+' '+(y+10*Math.cos(t)-10).toFixed(1)}return d};
+$('#g1').setAttribute('d',curl(148,284,78));$('#g2').setAttribute('d',curl(360,496,78));
 
 /* pictures open larger on the page */
 const box=document.createElement('dialog');box.id='zoom';box.innerHTML='<button aria-label="Close">Close</button><img alt="">';document.body.append(box);
@@ -336,13 +344,16 @@ fetch('blog.txt',{cache:'no-cache'}).then(x=>x.ok?x.text():'').then(t=>{
     let id='post-'+((m[2]||'').trim().toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'note');seen[id]=(seen[id]||0)+1;if(seen[id]>1)id+='-'+seen[id];return{id,title:m[1].trim(),date:(m[2]||'').trim(),sum:(m[3]||'').trim(),text:m[4]}}).filter(Boolean);
   $('#posts').innerHTML=POSTS.map(p=>`<div class="it"><span>${esc(p.date)}</span><div><h3><a href="#${p.id}">${esc(p.title)}</a></h3>${p.sum?`<p>${inline(p.sum)}</p>`:''}</div></div>`).join('')}).catch(()=>{}).finally(()=>{blogReady=true;if(location.hash.startsWith('#post-'))route()});
 
+/* top of the Home page: 'formulas' or 'photo' */
+const HOME_BANNER='formulas';
+
 /* pages: every page lives in this file and the address after # picks one */
 const views=[...document.querySelectorAll('.view')],base=document.title,T={home:'','starting-physics':'Writing','self-study':'Writing',cv:'Curriculum Vitae',post:'Blog','about-me':'About Me'};let now;
 function route(){
   const id=location.hash.slice(1)||'home',el=document.getElementById(id),page=document.getElementById('v-'+(id.startsWith('post-')?'post':id));if(id.startsWith('post-')&&blogReady)openPost(id);
   const v=page||(el&&el.closest('.view'))||now||$('#v-home'),n=v.id.slice(2),t=T[n]??n[0].toUpperCase()+n.slice(1);
   views.forEach(x=>x.hidden=x!==v);now=v;
-  $('#board').classList.toggle('in',!!t);$('#slogan').innerHTML=t?(/^(starting|self|post|cv)/.test(n)?'':`<h1>${t}</h1>`):'<q>Life is a complex with real and imaginary parts</q><cite>Angela Suba Natarajan</cite>';
+  $('#board').classList.toggle('in',!!t);$('#board').classList.toggle('formulas',!t&&HOME_BANNER==='formulas');$('#slogan').innerHTML=t?(/^(starting|self|post|cv)/.test(n)?'':`<h1>${t}</h1>`):'';
   document.querySelectorAll('.top nav a').forEach(a=>{const on=a.hash==='#'+n||(t==='Writing'&&a.hash==='#writing')||(t==='Blog'&&a.hash==='#blog');on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(on)a.parentNode.scrollLeft=a.offsetLeft-120});
   document.title=t?t+' | '+base:base;
   if(el&&!page)el.scrollIntoView();else scrollTo(0,0);
